@@ -1,11 +1,10 @@
-# Current handoff — THEME-CLOSURE-001 after PR #174 — 2026-11-29
+# Current handoff — THEME-CLOSURE-001 after PR #175 — 2026-11-29
 
-- Protected main `d2da1058294390cc73a10ff23a16bd20c4e98b45`; PR #174 merged from exact head `6140d9ff24e4202cb74e29cdba53943bca109bd8`.
-- PR #174 adds lifecycle regression tests and matching plan scope only. Exact-head AI_SELF_CHECK, traceability, release certification, Development QA, Windows bootstrap, browser smokes, frontend and audits passed; PHPUnit 859/7,427.
-- Resulting-main release certification run 46268748945 completed SUCCESS on merged main SHA `d2da1058294390cc73a10ff23a16bd20c4e98b45`.
-- THEME-CLOSURE-001 / SYS-THEME-ENGINE remains ACTIVE. Issue #74 is OPEN/BLOCKED; no live target provisioned, target acceptance incomplete. No stage advance, deployment or release claim.
-- PR #172 closed as superseded by #174. Other open PRs need fresh individual review; this checkpoint claims no status for them.
-- Next safe action: continue open issues/PR reconciliation. Await operator-provisioned target for governed Theme acceptance; preserve source, target and release evidence separately.
+- Protected main `67813bdac036d2ac05fad3d14b8a4862d477022b`; PR #175 progress reconciliation merged and resulting-main governance run 46269885396 passed.
+- PR #174 source merge `d2da1058294390cc73a10ff23a16bd20c4e98b45`; exact-head and resulting-main release certification passed. It adds Theme lifecycle regression tests and plan scope only.
+- THEME-CLOSURE-001 / SYS-THEME-ENGINE remains ACTIVE. Issue #74 is OPEN/BLOCKED; no operator-provisioned target, target acceptance incomplete. No stage advance, deployment or release claim.
+- PR #172 closed as superseded. Remaining open dependency PRs: #165/#167 old-head CI green but stale-base; #166 Development QA failed; #160/#161/#162/#171 stale-base certification failures; #143 stale base despite older green CI.
+- Next safe action: refresh each dependency PR on current main with exact lockfile scope and CI; close superseded stale carriers after replacements are ready. Preserve source, target and release evidence separately.
 
 
 # Owner-directed AI source review policy — 2026-11-28
