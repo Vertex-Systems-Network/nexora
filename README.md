@@ -4,7 +4,7 @@
 
 **Current development candidate:** `1.0.0-rc.94` — installer protocol `v5.29`.
 
-> **Canonical current status (2026-11-29):** protected main `d2da1058294390cc73a10ff23a16bd20c4e98b45` includes PR #152 and PR #174 source integration. Resulting-main release certification [46268748945](https://github.com/Vertex-Systems-Network/nexora/actions/runs/46268748945) completed SUCCESS. Theme remains ACTIVE pending target acceptance; #74 and release remain **BLOCKED**.
+> **Canonical current status (2026-11-29):** protected main `e50b92b8f05e94c313a1430a20cc3a5016642149` includes Theme lifecycle tests and reconciled dependency updates. Resulting-main governance run [46272955672](https://github.com/Vertex-Systems-Network/nexora/actions/runs/46272955672) completed SUCCESS. THEME-CLOSURE-001 / SYS-THEME-ENGINE remains ACTIVE pending target acceptance; Issue #74 remains OPEN/BLOCKED. Live open PRs: zero.
 
 > **Nine-point batch:** source reconciliation and disposable SQLite install/readiness/CLI↔web identity/login/recovery PASS. Approval-enforcement proposal #87 closed **NOT_PLANNED** under the owner decision. Historical key acceptance #72, live target #74 and final-release prerequisites remain incomplete. [Measured nine-point table](docs/nine-point-closure-batch.md) and [runtime proof](docs/stable-runtime-verification-2026-09-30.md). This PR reconciles the plan; it does not complete the product.
 
@@ -24,12 +24,13 @@ This rule applies on every AI development start, including work resumed from an 
 
 ## AI-Native Progress Ledger
 
-- **Observed:** 2026-11-29 (Asia/Karachi); protected main `d2da1058294390cc73a10ff23a16bd20c4e98b45`; PR #174 merged by squash (exact PR head `6140d9ff24e4202cb74e29cdba53943bca109bd8`).
-- **Stage/units:** THEME-CLOSURE-001 / SYS-THEME-ENGINE — ACTIVE. PR #152 source work and PR #174 lifecycle regression tests are SOURCE_INTEGRATED.
-- **PR #174:** adds three Theme lifecycle regression tests and matching plan scope; no production/runtime code changes. Exact-head AI_SELF_CHECK recorded in [PR #174](https://github.com/Vertex-Systems-Network/nexora/pull/174). Exact-head PR traceability, release certification, development execution QA, Windows bootstrap QA, browser smoke, frontend tests and audits all passed. PHPUnit: 859 tests / 7,427 assertions; frontend: 14/14.
-- **Resulting main:** release certification [46268748945](https://github.com/Vertex-Systems-Network/nexora/actions/runs/46268748945) **SUCCESS** on merged main SHA `d2da1058294390cc73a10ff23a16bd20c4e98b45`.
-- **Next:** Theme's registered target-dependent Definition of Done is still pending. Await an operator-provisioned target, then use the governed target verification path. Keep #74 OPEN/BLOCKED; do not advance to Extension based on source CI.
-- **Issue/PR intake:** Issue #74 remains OPEN/BLOCKED pending an operator-provisioned target. PR #174 is merged; prior stale carrier #172 is closed as superseded. Other open PRs require separate reconciliation; no freshness or review claim is made here.
+- **Observed:** 2026-11-29 (Asia/Karachi); protected main `e50b92b8f05e94c313a1430a20cc3a5016642149`. PR #174 merged as `d2da1058294390cc73a10ff23a16bd20c4e98b45`; PR #175 docs mirror merged as `67813bdac036d2ac05fad3d14b8a4862d477022b`; dependency intake PRs #177, #178 and #180 are integrated.
+- **Stage/units:** THEME-CLOSURE-001 / SYS-THEME-ENGINE — ACTIVE. Theme lifecycle tests and current dependency locks are SOURCE_INTEGRATED.
+- **PR #174:** adds three Theme lifecycle regression tests and matching plan scope; no production/runtime code changes. Exact-head AI_SELF_CHECK recorded in [PR #174](https://github.com/Vertex-Systems-Network/nexora/pull/174). Exact-head traceability, release certification, Development QA, Windows bootstrap QA, browser smoke, frontend tests and audits passed. PHPUnit: 859 tests / 7,427 assertions; frontend: 14/14.
+- **Dependency intake:** #177 and #178 merged compatible Laravel dependencies; #180 consolidated current frontend dependency updates. Exact-head governance, traceability, Development QA, Windows QA and resulting-main checks passed. PHPUnit 859 / 7,427; frontend 14/14; Composer and npm audits reported zero advisories/vulnerabilities. #166 was closed because PHPUnit 13.4 requires PHP 8.4 while Development QA uses PHP 8.3.
+- **Resulting main:** #174 release certification [46268748945](https://github.com/Vertex-Systems-Network/nexora/actions/runs/46268748945), #175 governance [46269885396](https://github.com/Vertex-Systems-Network/nexora/actions/runs/46269885396), and current main governance [46272955672](https://github.com/Vertex-Systems-Network/nexora/actions/runs/46272955672) completed SUCCESS.
+- **Next:** Issue #74 is the sole open item. Await an operator-provisioned target, then run governed target acceptance. Keep THEME-CLOSURE-001 current; do not advance to Extension from source CI.
+- **Issue/PR intake:** Issue #74 remains OPEN/BLOCKED pending an operator-provisioned target. There are zero open PRs. #165/#167/#160/#161/#162/#171/#143/#179 were closed as superseded after clean carriers #177/#178/#180; #166 was closed as PHP-version incompatible. No unresolved PR remains.
 - **Target/release:** BLOCKED. No live target, target verification, deployment, release or stage advancement is claimed.
 - **Current module progress:** `[??????????]` N/A — canonical numeric metric unavailable.
 - **Overall progress:** `[??????????]` N/A — canonical numeric metric unavailable.
