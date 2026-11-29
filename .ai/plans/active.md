@@ -8,6 +8,11 @@
 - Scope remains test-only; no production/runtime code or target behavior changed. THEME-CLOSURE-001 remains ACTIVE pending target-dependent DoD; Issue #74 stays OPEN/BLOCKED. No target verification, release, deployment or stage advancement is claimed.
 - Next: continue issue/PR intake in sequence. Await operator-provisioned target and use governed acceptance path.
 
+## PR #175 progress mirror milestone — 2026-11-29
+
+Documentation-only progress reconciliation merged to protected main as `67813bdac036d2ac05fad3d14b8a4862d477022b`; exact-head CI passed and resulting-main governance run 46269885396 completed SUCCESS. README, progress mirror, checkpoint, state, handoff, queue and this plan now record PR #174 integration and resulting-main release run 46268748945 success. THEME-CLOSURE-001 remains ACTIVE pending Issue #74 target evidence. Current open dependency PRs require individual refresh or closure before unrelated implementation continues.
+
+
 # THEME-CLOSURE-001 / SYS-THEME-ENGINE / SEC-THEME-CI-DEPS-001 / SEC-REVIEW-OVERRIDE-PR152 — missing-file recovery regression batch
 
 - NEX-THEME-FALLBACK-008, same existing unit and isolated carrier #172, no stage advancement. Baseline ThemeManager blob 2988d6c25f42607282d29a823132c54d88a5ebdd: activate checks required files before DB transaction; rollback invokes activate; active falls back to nexora.base on missing files. CTQs: missing stylesheet rejects activation, missing prior home template rejects rollback, both preserve active DB state; missing active home template triggers public fallback without silently changing persisted active identity. File presence is not cryptographic content verification.
