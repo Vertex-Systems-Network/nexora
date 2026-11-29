@@ -1,10 +1,12 @@
-# Current handoff — THEME-CLOSURE-001 after PR #152 — 2026-11-29
+# Current handoff — THEME-CLOSURE-001 after PR #174 — 2026-11-29
 
-- Protected main `d42f480f6776d7bfcbee5a1968a0a6e08d71336c`; PR #152 merged from exact head `c565d8facde3152f850a3dc4f180b28a71bae014`.
-- Exact-head and resulting-main certification passed: 856 PHPUnit tests / 7,370 assertions; dependency audits clean. Exact-head traceability, Windows, frontend and browser QA passed.
-- Source-review/integration milestone SOURCE_INTEGRATED. THEME-CLOSURE-001 / SYS-THEME-ENGINE remains ACTIVE because target-dependent lifecycle acceptance is not met. #74 is OPEN/BLOCKED; no target is provisioned.
-- Next safe action: wait for authorized target provisioning and execute the governed target acceptance path; keep source, target and release evidence separate. Do not start EXTENSION-CLOSURE-001 or claim TARGET_VERIFIED before the current Theme DoD is met.
-- Open PRs #165/#167 have green CI but no reviews; #166 has failing Development QA; #160/#161/#162/#171 have stale bases/failing certification; #143 is stale despite older green CI; #172 contains separate planned Theme tests but has a stale base and is non-mergeable. Preserve them for separate reconciliation; #152's waiver does not cover them.
+- Protected main `d2da1058294390cc73a10ff23a16bd20c4e98b45`; PR #174 merged from exact head `6140d9ff24e4202cb74e29cdba53943bca109bd8`.
+- PR #174 adds lifecycle regression tests and matching plan scope only. Exact-head AI_SELF_CHECK, traceability, release certification, Development QA, Windows bootstrap, browser smokes, frontend and audits passed; PHPUnit 859/7,427.
+- Resulting-main release certification run 46268748945 was IN_PROGRESS at last observation (backend PHPUnit compatibility running); terminal result is pending.
+- THEME-CLOSURE-001 / SYS-THEME-ENGINE remains ACTIVE. Issue #74 is OPEN/BLOCKED; no live target provisioned, target acceptance incomplete. No stage advance, deployment or release claim.
+- PR #172 closed as superseded by #174. Other open PRs need fresh individual review; this checkpoint claims no status for them.
+- Next safe action: capture terminal result of run 46268748945, then continue open issues/PR reconciliation. Await operator-provisioned target for governed Theme acceptance; preserve source, target and release evidence separately.
+
 
 # Owner-directed AI source review policy — 2026-11-28
 
