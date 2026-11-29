@@ -2,9 +2,9 @@ schema_version: 1
 repository: Vertex-Systems-Network/nexora
 observed_main:
   branch: main
-  sha: d2da1058294390cc73a10ff23a16bd20c4e98b45
+  sha: 67813bdac036d2ac05fad3d14b8a4862d477022b
   observed_at: '2026-11-29'
-  semantics: '#174 merged; PR-head CI PASS; resulting-main certification passed; Theme target acceptance pending; #74 BLOCKED.'
+  semantics: '#174 source and #175 progress mirror merged; resulting-main governance passed; Theme target acceptance pending; #74 BLOCKED.'
 active_issue:
   number: 74
 active_pr: null
@@ -17,14 +17,14 @@ current_milestone:
   id: NEX-THEME-FALLBACK-008
   status: SOURCE_INTEGRATED
 last_completed_milestone:
-  main_commit: d2da1058294390cc73a10ff23a16bd20c4e98b45
-  summary: 'PR #174 lifecycle regressions merged; PR-head evidence passed; resulting-main certification run 46268748945 passed; Theme remains active pending target evidence.'
-exact_next_safe_action: 'Continue issue/PR intake; keep THEME-CLOSURE-001 current until target-dependent DoD is met; await operator-provisioned target and retain #74 BLOCKED.'
+  main_commit: 67813bdac036d2ac05fad3d14b8a4862d477022b
+  summary: 'PR #175 progress mirror merged as 67813bd; resulting-main governance run 46269885396 passed. PR #174 lifecycle tests remain source-integrated; Theme remains active pending target evidence.'
+exact_next_safe_action: 'Reconcile stale dependency PRs one at a time against current main; keep THEME-CLOSURE-001 current until target-dependent DoD is met; await operator-provisioned target and retain #74 BLOCKED.'
 pending_runner_ids: []
 blocked_runner_ids: []
 current_blockers:
 - THEME-CLOSURE-001 target acceptance is pending an operator-provisioned target; #74 remains OPEN/BLOCKED.
-- Other open PRs still require separate reconciliation; this checkpoint makes no new review/freshness claim.
+- Open dependency PRs #165/#167 have old-head green CI but stale base; #166 has failed Development QA; #160/#161/#162/#171 have stale-base certification failures; #143 has old base and earlier green CI.
 - #74 actual target acceptance remains open; no live target provisioned or mutated.
 timeout_control:
   max_consolidated_status_refreshes_per_milestone: 1
@@ -43,7 +43,7 @@ readme_progress_sync:
 state_drift:
   detected: false
   notes:
-  - 'PR #174 and resulting-main run 46268748945 are reconciled; documentation mirror is being finalized through PR #175.'
+  - 'PR #174 source integration and PR #175 progress mirror are reconciled; resulting-main runs 46268748945 and 46269885396 passed.'
 future_target_input:
   placeholder: <operator-provided-target-path>
   availability: NOT_PROVISIONED
