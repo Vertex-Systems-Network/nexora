@@ -7,3 +7,7 @@ Dependency PRs #165/#167 and frontend PRs #160/#161/#162/#171/#143/#179 were clo
 THEME-CLOSURE-001 / SYS-THEME-ENGINE remains ACTIVE. Issue #74 remains OPEN/BLOCKED because target-dependent acceptance requires an operator-provisioned target. No target, deployment, release or stage advancement is claimed.
 
 Next: await the operator-provisioned target and perform governed Theme acceptance; retain #74 as BLOCKED until exact target evidence is accepted.
+
+
+Target command remains operator-supplied; no local path is recorded:
+`npm run runtime:recover -- --target="<operator-provided-target-path>" --apply --confirm=RECOVER-RUNTIME`
