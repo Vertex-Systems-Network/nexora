@@ -1,6 +1,6 @@
-# Current checkpoint — PR #174 source integration; resulting-main certification pending — 2026-11-29
+# Current checkpoint — PR #175 progress reconciliation merged and certified — 2026-11-29
 
-- **Protected main:** `d2da1058294390cc73a10ff23a16bd20c4e98b45`; squash merge of PR #174 exact head `6140d9ff24e4202cb74e29cdba53943bca109bd8`.
+- **Protected main:** `67813bdac036d2ac05fad3d14b8a4862d477022b`; squash merge of docs PR #175 (PR #174 source merged as `d2da1058294390cc73a10ff23a16bd20c4e98b45`) `6140d9ff24e4202cb74e29cdba53943bca109bd8`.
 - **PR #174 exact-head evidence:** exact-head AI_SELF_CHECK recorded; PR traceability, release certification, development execution QA, Windows bootstrap QA, Chromium installer/Admin smoke, frontend 14/14 and dependency audits passed. PHPUnit: 859 tests / 7,427 assertions. The PR adds test coverage and plan scope only, with no production/runtime code changes.
 - **Resulting-main evidence:** release certification [46268748945](https://github.com/Vertex-Systems-Network/nexora/actions/runs/46268748945) completed SUCCESS on merged main SHA `d2da1058294390cc73a10ff23a16bd20c4e98b45`.
 - **Stage:** THEME-CLOSURE-001 / SYS-THEME-ENGINE remains ACTIVE. Theme acceptance is target-dependent; no live target is provisioned. #74 remains OPEN/BLOCKED; no target verification, deployment, release or stage advancement.
