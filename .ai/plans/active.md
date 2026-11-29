@@ -4,9 +4,9 @@
 
 - PR #174 exact head `6140d9ff24e4202cb74e29cdba53943bca109bd8` merged by squash to protected main as `d2da1058294390cc73a10ff23a16bd20c4e98b45`.
 - Three lifecycle regression tests and this plan scope are SOURCE_INTEGRATED. Exact-head AI_SELF_CHECK, traceability, release certification, Development QA, Windows bootstrap QA, browser smokes, frontend tests and audits passed. PHPUnit 859 tests / 7,427 assertions; frontend 14/14.
-- Resulting-main release certification run 46268748945 remains IN_PROGRESS at last observation; do not claim its result until terminal.
+- Resulting-main release certification run 46268748945 completed SUCCESS on merged main SHA `d2da1058294390cc73a10ff23a16bd20c4e98b45`.
 - Scope remains test-only; no production/runtime code or target behavior changed. THEME-CLOSURE-001 remains ACTIVE pending target-dependent DoD; Issue #74 stays OPEN/BLOCKED. No target verification, release, deployment or stage advancement is claimed.
-- Next: record resulting-main terminal CI, then continue intake in sequence. Await operator-provisioned target and use governed acceptance path.
+- Next: continue issue/PR intake in sequence. Await operator-provisioned target and use governed acceptance path.
 
 # THEME-CLOSURE-001 / SYS-THEME-ENGINE / SEC-THEME-CI-DEPS-001 / SEC-REVIEW-OVERRIDE-PR152 — missing-file recovery regression batch
 
