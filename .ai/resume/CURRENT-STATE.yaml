@@ -2,29 +2,29 @@ schema_version: 1
 repository: Vertex-Systems-Network/nexora
 observed_main:
   branch: main
-  sha: 8c0a2d7bdf8e4df8e98b21e3c0d7ba4d3518e4eb
+  sha: d42f480f6776d7bfcbee5a1968a0a6e08d71336c
   observed_at: '2026-11-29'
-  semantics: '#151 merged; #152 active theme lifecycle carrier; dependency PR failures preserved.'
+  semantics: '#152 merged; exact-head and resulting-main CI PASS; Theme target acceptance remains pending; #74 BLOCKED.'
 active_issue:
   number: 74
-active_pr: 152
-active_branch: claude/wizardly-ptolemy-i21c24
+active_pr: null
+active_branch: null
 current_stage:
   id: THEME-CLOSURE-001
   unit: SYS-THEME-ENGINE
   status: ACTIVE
 current_milestone:
   id: NEX-AI-SOURCE-REVIEW-015
-  status: VERIFYING
+  status: SOURCE_INTEGRATED
 last_completed_milestone:
-  main_commit: 8c0a2d7bdf8e4df8e98b21e3c0d7ba4d3518e4eb
-  summary: 'ARCH-BOUNDARY-100 source integrated (#151)'
-exact_next_safe_action: Verify fresh CI on the latest exact PR #152 head, record AI_SELF_CHECK, then integrate only if all source gates pass; no target advancement.
-pending_runner_ids:
-- RB-NEX-AI-SOURCE-REVIEW-015
+  main_commit: d42f480f6776d7bfcbee5a1968a0a6e08d71336c
+  summary: 'PR #152 source integration merged; resulting-main certification passed; Theme remains active pending target evidence.'
+exact_next_safe_action: 'Keep THEME-CLOSURE-001 current until its target-dependent DoD is met; await an operator-provisioned target and retain #74 BLOCKED. Do not advance from source CI alone.'
+pending_runner_ids: []
 blocked_runner_ids: []
 current_blockers:
-- Fresh policy-head CI and exact-head AI_SELF_CHECK pending; previous 856/7369 PASS is historical to previous head.
+- THEME-CLOSURE-001 target acceptance is pending an operator-provisioned target; #74 remains OPEN/BLOCKED.
+- Open PR queue remains unreconciled: #165/#167 CI green but no reviews; #166 Development QA failed; other carriers have stale bases or failed certification.
 - #74 actual target acceptance remains open; no live target provisioned or mutated.
 timeout_control:
   max_consolidated_status_refreshes_per_milestone: 1
@@ -43,7 +43,7 @@ readme_progress_sync:
 state_drift:
   detected: false
   notes:
-  - 'Current main verified directly; earlier #102 pending-carrier descriptions are historical.'
+  - 'State and progress mirror were reconciled to main d42f480 after #152 merge and run 46261307755 success.'
 future_target_input:
   placeholder: <operator-provided-target-path>
   availability: NOT_PROVISIONED
