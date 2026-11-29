@@ -4,7 +4,7 @@ Protected main is `d2da1058294390cc73a10ff23a16bd20c4e98b45`, the squash merge o
 
 Exact-head AI_SELF_CHECK is recorded on [PR #174](https://github.com/Vertex-Systems-Network/nexora/pull/174). Exact-head traceability, release certification, development QA, Windows bootstrap QA, browser smokes, frontend 14/14 and dependency audits passed; PHPUnit 859 tests / 7,427 assertions.
 
-Resulting-main release certification [46268748945](https://github.com/Vertex-Systems-Network/nexora/actions/runs/46268748945) remained IN_PROGRESS at last observation, with backend PHPUnit compatibility running. Do not transfer PR-head evidence as a resulting-main result.
+Resulting-main release certification [46268748945](https://github.com/Vertex-Systems-Network/nexora/actions/runs/46268748945) completed SUCCESS on merged main SHA `d2da1058294390cc73a10ff23a16bd20c4e98b45`.
 
 THEME-CLOSURE-001 / SYS-THEME-ENGINE remains ACTIVE. #74 remains OPEN/BLOCKED because no target is provisioned; no target verification, deployment, release or stage advancement is claimed. PR #172 is closed as superseded by #174. Other open PRs require independent current reconciliation.
 
