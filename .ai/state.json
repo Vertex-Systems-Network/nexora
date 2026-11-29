@@ -5,7 +5,7 @@
   "control_plane_branch": "claude/wizardly-ptolemy-i21c24",
   "base_branch": "main",
   "base_sha": "8c0a2d7bdf8e4df8e98b21e3c0d7ba4d3518e4eb",
-  "last_verified_source_sha": "d42f480f6776d7bfcbee5a1968a0a6e08d71336c",
+  "last_verified_source_sha": "e50b92b8f05e94c313a1430a20cc3a5016642149",
   "source_release": "1.0.0-rc.94",
   "installer_protocol": "v5.29",
   "source_generation": "n1-v5.29",
@@ -16,7 +16,7 @@
     "id": "THEME-CLOSURE-001",
     "name": "Theme Closure",
     "status": "ACTIVE",
-    "scope_note": "PR #152 source lifecycle, dependency remediation and AI source-review policy are integrated and verified on exact PR head and resulting main. THEME-CLOSURE-001 remains ACTIVE because its registered target-dependent acceptance is pending real target evidence. Issue #74 remains BLOCKED; no deployment, release or TARGET_VERIFIED claim."
+    "scope_note": "PR #152 source lifecycle, dependency remediation and AI source-review policy are integrated and verified on exact PR head and resulting main. Theme remains ACTIVE because registered target-dependent acceptance is pending real target evidence. Issue #74 remains BLOCKED; no deployment, release or TARGET_VERIFIED claim. Live PR queue is reconciled: zero open PRs."
   },
   "active_development_units": [
     "SYS-THEME-ENGINE"
@@ -95,10 +95,9 @@
     "guardrail": "Do not advance from source/CI, AI prose, app.url ownership, a bare /login 200, or historical repair evidence alone. Do not weaken TLS, redirects, child bounds, lock review, or target identity controls. Keep Source, Target and Release evidence separate."
   },
   "next_actions": [
-    "Await an operator-provisioned target before running the governed Theme/RUNTIME-TARGET-ACCEPTANCE verification; retain #74 as BLOCKED until exact target readiness, CLI-to-web identity and same-origin /login evidence pass.",
-    "Reconcile the open PR queue against current main. Do not merge stale, failing, review-pending or out-of-scope dependency carriers.",
-    "Rotate the credential exposed by quarantined PR #71 through an authorized target/provider path without recording the replacement secret.",
-    "Only after all target gates pass, mark RUNTIME-TARGET-ACCEPTANCE TARGET_VERIFIED."
+    "Await an operator-provisioned target before running governed THEME-CLOSURE-001 target acceptance; retain #74 as BLOCKED until exact target evidence is accepted.",
+    "Keep source, target and release evidence separate; do not advance to EXTENSION-CLOSURE-001 from source CI alone.",
+    "Resume issue/PR intake when new repository items appear."
   ],
   "next_stage": {
     "id": "EXTENSION-CLOSURE-001",
