@@ -425,11 +425,11 @@ tasks:
   - id: RB-NEX-PR152-SOURCE-INTEGRATION-013
     source_work: SEC-PR152-SOURCE-INTEGRATION
     source_issue_or_pr: 'PR #152'
-    command_or_workflow: existing release certification, strict actual PHPUnit summary, locked audits, development checkout, Windows bootstrap, traceability and independent protected-change review
+    command_or_workflow: existing release certification, strict actual PHPUnit summary, locked audits, development checkout, Windows bootstrap, traceability and exact-head AI_SELF_CHECK
     source_ref: claude/wizardly-ptolemy-i21c24
     source_sha: null
     environment_matrix_input_fixture: unchanged workflows and reviewed-promoted lock pair; main-target development PHP 8.3 and release PHP 8.4; exact published head binding on PR
-    authorization_state: owner approved narrow source merge-time exception; independent review and fresh exact-head CI required; no target/release authority
+    authorization_state: owner approved narrow source merge-time exception; exact-head AI_SELF_CHECK and fresh exact-head CI required; no target/release authority
     security_critical: true
     merge_blocking: true
     expected_runner_time: null

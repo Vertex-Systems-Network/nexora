@@ -3,7 +3,7 @@ repository: Vertex-Systems-Network/nexora
 observed_main:
   branch: main
   sha: 8c0a2d7bdf8e4df8e98b21e3c0d7ba4d3518e4eb
-  observed_at: '2026-11-28'
+  observed_at: '2026-11-29'
   semantics: '#151 merged; #152 active theme lifecycle carrier; dependency PR failures preserved.'
 active_issue:
   number: 74
@@ -19,7 +19,7 @@ current_milestone:
 last_completed_milestone:
   main_commit: 8c0a2d7bdf8e4df8e98b21e3c0d7ba4d3518e4eb
   summary: 'ARCH-BOUNDARY-100 source integrated (#151)'
-exact_next_safe_action: Publish owner-authorized AI source-review policy; verify fresh CI and exact-head AI_SELF_CHECK before source merge; no target advancement.
+exact_next_safe_action: Verify fresh CI on the latest exact PR #152 head, record AI_SELF_CHECK, then integrate only if all source gates pass; no target advancement.
 pending_runner_ids:
 - RB-NEX-AI-SOURCE-REVIEW-015
 blocked_runner_ids: []

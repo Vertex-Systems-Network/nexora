@@ -16,7 +16,7 @@
     "id": "THEME-CLOSURE-001",
     "name": "Theme Closure",
     "status": "ACTIVE",
-    "scope_note": "Owner approved AI_SELF_CHECK for source-only review and the narrow PR #152 source integration exception; fresh exact-head CI and AI_SELF_CHECK pending. Target BLOCKED, theme ACTIVE; no release claim."
+    "scope_note": "Owner-approved AI_SELF_CHECK for source-only review and narrow PR #152 source integration; fresh CI on the latest documentation head and exact-head AI_SELF_CHECK pending. Target BLOCKED, theme ACTIVE; no release claim."
   },
   "active_development_units": [
     "SYS-THEME-ENGINE",
@@ -99,7 +99,7 @@
     "guardrail": "Do not advance from source/CI, AI prose, app.url ownership, a bare /login 200, or historical repair evidence alone. Do not weaken TLS, redirects, child bounds, lock review, or target identity controls. Keep Source, Target and Release evidence separate."
   },
   "next_actions": [
-    "PR #152: perform exact-head AI_SELF_CHECK and verify fresh CI including actual warning-hard test summary. Merge only under the approved narrow exception after all source gates pass; #74 stays BLOCKED.",
+    "PR #152: verify exact-head CI including actual warning-hard test summary, record AI_SELF_CHECK and merge only under the approved narrow exception after all source gates pass; #74 stays BLOCKED.",
     "Each increment: register unit, threat model, active plan, exact-head source AI_SELF_CHECK and applicable external/domain/target review before merge.",
     "After an actual target is provisioned, obtain fresh readiness/current receipt evidence through the governed install/recovery path appropriate to its installed release.",
     "Require the configured app.url web process to consume a fresh target-local one-time source/runtime challenge and verify the same acknowledgement through the exact target CLI.",

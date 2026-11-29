@@ -28,7 +28,7 @@ This rule applies on every AI development start, including work resumed from an 
 - **Stage/units:** THEME-CLOSURE-001 / SYS-THEME-ENGINE / SEC-THEME-CI-DEPS-001 / SEC-REVIEW-OVERRIDE-PR152 / SEC-PR152-SOURCE-INTEGRATION / SEC-AI-SOURCE-REVIEW-POLICY — ACTIVE / VERIFYING.
 - **Owner decision:** mandatory separate reviewer removed for source-only work; exact-head AI_SELF_CHECK required, no fabricated independent review. [Policy](.ai/governance/source-review-policy.md).
 - **Previous exact-head evidence:** `87051c9c18fa9ae0ef6350f771b5910fab3fed0b` 856 tests / 7369 assertions, zero PHPUnit warnings, locked audits zero, full CI PASS. Prior SHA only. Warning fix and locks unchanged.
-- **Next:** record the exact-head AI_SELF_CHECK on PR #152; if the check and required CI remain green, integrate the source change under its bounded exception. Native, domain/target/release requirements remain unchanged; #74 stays BLOCKED.
+- **Next:** rerun required CI on the final source head and record its exact-head AI_SELF_CHECK on PR #152; integrate only if all gates remain green. Native, domain/target/release requirements remain unchanged; #74 stays BLOCKED.
 - **Target/release:** BLOCKED, #74 stays open; no live target, deployment, release or stage advancement.
 - **Current module progress:** `[??????????]` N/A — canonical numeric metric unavailable
 - **Overall progress:** `[??????????]` N/A — canonical numeric metric unavailable
