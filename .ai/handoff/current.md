@@ -1,11 +1,10 @@
-# Current handoff — THEME-CLOSURE-001 after PR #174 — 2026-11-29
+# Current handoff — THEME-CLOSURE-001 after issue/PR intake — 2026-11-29
 
-- Protected main `d2da1058294390cc73a10ff23a16bd20c4e98b45`; PR #174 merged from exact head `6140d9ff24e4202cb74e29cdba53943bca109bd8`.
-- PR #174 adds lifecycle regression tests and matching plan scope only. Exact-head AI_SELF_CHECK, traceability, release certification, Development QA, Windows bootstrap, browser smokes, frontend and audits passed; PHPUnit 859/7,427.
-- Resulting-main release certification run 46268748945 completed SUCCESS on merged main SHA `d2da1058294390cc73a10ff23a16bd20c4e98b45`.
-- THEME-CLOSURE-001 / SYS-THEME-ENGINE remains ACTIVE. Issue #74 is OPEN/BLOCKED; no live target provisioned, target acceptance incomplete. No stage advance, deployment or release claim.
-- PR #172 closed as superseded by #174. Other open PRs need fresh individual review; this checkpoint claims no status for them.
-- Next safe action: continue open issues/PR reconciliation. Await operator-provisioned target for governed Theme acceptance; preserve source, target and release evidence separately.
+- Protected main `e50b92b8f05e94c313a1430a20cc3a5016642149`; resulting-main governance run 46272955672 completed SUCCESS.
+- PR #174 lifecycle regression tests and PR #175 progress mirror are integrated. Dependency carriers #177, #178 and #180 are integrated; exact-head and resulting-main gates passed.
+- THEME-CLOSURE-001 / SYS-THEME-ENGINE remains ACTIVE. Issue #74 is the only open issue and remains OPEN/BLOCKED pending an operator-provisioned target. There are zero open PRs.
+- Old dependency PRs #165/#167 and frontend PRs #160/#161/#162/#171/#143/#179 are closed as superseded. #166 is closed because PHPUnit 13.4 requires PHP 8.4, incompatible with PHP 8.3 Development QA.
+- Next safe action: await operator target provisioning, then run governed Theme target acceptance. Preserve source, target and release evidence separately.
 
 
 # Owner-directed AI source review policy — 2026-11-28
