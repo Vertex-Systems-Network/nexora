@@ -19,7 +19,7 @@ current_milestone:
 last_completed_milestone:
   main_commit: d42f480f6776d7bfcbee5a1968a0a6e08d71336c
   summary: 'PR #152 source integration merged; resulting-main certification passed; Theme remains active pending target evidence.'
-exact_next_safe_action: Keep THEME-CLOSURE-001 current until its target-dependent DoD is met; await an operator-provisioned target and retain #74 BLOCKED. Do not advance from source CI alone.
+exact_next_safe_action: 'Keep THEME-CLOSURE-001 current until its target-dependent DoD is met; await an operator-provisioned target and retain #74 BLOCKED. Do not advance from source CI alone.'
 pending_runner_ids: []
 blocked_runner_ids: []
 current_blockers:
