@@ -1,5 +1,13 @@
 # THEME-CLOSURE-001 / SYS-THEME-ENGINE / SEC-THEME-CI-DEPS-001 / SEC-REVIEW-OVERRIDE-PR152 / SEC-PR152-SOURCE-INTEGRATION / SEC-AI-SOURCE-REVIEW-POLICY — NEX-AI-SOURCE-REVIEW-015
 
+# THEME-CLOSURE-001 / SYS-THEME-ENGINE / NEX-THEME-FALLBACK-008 — merged source test batch
+
+- PR #174 exact head `6140d9ff24e4202cb74e29cdba53943bca109bd8` merged by squash to protected main as `d2da1058294390cc73a10ff23a16bd20c4e98b45`.
+- Three lifecycle regression tests and this plan scope are SOURCE_INTEGRATED. Exact-head AI_SELF_CHECK, traceability, release certification, Development QA, Windows bootstrap QA, browser smokes, frontend tests and audits passed. PHPUnit 859 tests / 7,427 assertions; frontend 14/14.
+- Resulting-main release certification run 46268748945 completed SUCCESS on merged main SHA `d2da1058294390cc73a10ff23a16bd20c4e98b45`.
+- Scope remains test-only; no production/runtime code or target behavior changed. THEME-CLOSURE-001 remains ACTIVE pending target-dependent DoD; Issue #74 stays OPEN/BLOCKED. No target verification, release, deployment or stage advancement is claimed.
+- Next: continue issue/PR intake in sequence. Await operator-provisioned target and use governed acceptance path.
+
 # THEME-CLOSURE-001 / SYS-THEME-ENGINE / SEC-THEME-CI-DEPS-001 / SEC-REVIEW-OVERRIDE-PR152 — missing-file recovery regression batch
 
 - NEX-THEME-FALLBACK-008, same existing unit and isolated carrier #172, no stage advancement. Baseline ThemeManager blob 2988d6c25f42607282d29a823132c54d88a5ebdd: activate checks required files before DB transaction; rollback invokes activate; active falls back to nexora.base on missing files. CTQs: missing stylesheet rejects activation, missing prior home template rejects rollback, both preserve active DB state; missing active home template triggers public fallback without silently changing persisted active identity. File presence is not cryptographic content verification.

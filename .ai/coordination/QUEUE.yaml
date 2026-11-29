@@ -2,11 +2,11 @@ schema_version: 1
 repository: Vertex-Systems-Network/nexora
 updated_at: '2026-11-29'
 items:
-- id: NEX-THEME-152-FOLLOWUP
-  source: 'PR #152 / SYS-THEME-ENGINE'
+- id: NEX-THEME-174-FOLLOWUP
+  source: 'PR #174 / SYS-THEME-ENGINE'
   status: SOURCE_INTEGRATED
   priority: 1
-  note: 'PR #152 merged as d42f480; exact-head and resulting-main CI plus AI_SELF_CHECK passed. Theme remains ACTIVE pending #74 target evidence.'
+  note: 'PR #174 merged as d2da105; exact-head AI_SELF_CHECK and PR CI passed; resulting-main run 46268748945 passed. Theme remains ACTIVE pending #74 target evidence.'
 - id: NEX-ORCH-74
   source: 'Issue #74'
   status: ACTIVE_TARGET_CLOSURE

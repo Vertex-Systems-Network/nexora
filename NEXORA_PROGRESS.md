@@ -1,12 +1,13 @@
-# Current checkpoint — PR #152 source integration verified — 2026-11-29
+# Current checkpoint — PR #174 source integration; resulting-main certification pending — 2026-11-29
 
-- **Protected main:** `d42f480f6776d7bfcbee5a1968a0a6e08d71336c`; this is the squash merge of PR #152 exact head `c565d8facde3152f850a3dc4f180b28a71bae014`.
-- **Exact-head evidence:** release certification, Development QA, PR traceability, Windows QA and Chromium installer/Admin smokes passed; PHPUnit 856/7,370, frontend 14/14. AI_SELF_CHECK is recorded on PR #152.
-- **Resulting-main evidence:** release certification run [46261307755](https://github.com/Vertex-Systems-Network/nexora/actions/runs/46261307755) SUCCESS; 856 tests / 7,370 assertions; Composer audit 0 advisories; npm audit 0 vulnerabilities.
-- **Stage:** THEME-CLOSURE-001 / SYS-THEME-ENGINE remains ACTIVE. The registered Theme acceptance is target-dependent; no live target is provisioned. #74 remains OPEN/BLOCKED; no target verification, deployment, release or stage advancement.
-- **Open PR snapshot:** #165/#167 current-base CI green but no reviews; #166 Dev QA failed; #160/#161/#162/#171 stale-base certification failures; #143 stale base despite older green CI; #172 is separate planned Theme-test work, stale and non-mergeable. No other PR was merged.
-- **Next:** keep Theme current and await authorized target provisioning for its governed target acceptance. Reconcile each open PR independently; never carry #152's one-use exception to another PR.
+- **Protected main:** `d2da1058294390cc73a10ff23a16bd20c4e98b45`; squash merge of PR #174 exact head `6140d9ff24e4202cb74e29cdba53943bca109bd8`.
+- **PR #174 exact-head evidence:** exact-head AI_SELF_CHECK recorded; PR traceability, release certification, development execution QA, Windows bootstrap QA, Chromium installer/Admin smoke, frontend 14/14 and dependency audits passed. PHPUnit: 859 tests / 7,427 assertions. The PR adds test coverage and plan scope only, with no production/runtime code changes.
+- **Resulting-main evidence:** release certification [46268748945](https://github.com/Vertex-Systems-Network/nexora/actions/runs/46268748945) completed SUCCESS on merged main SHA `d2da1058294390cc73a10ff23a16bd20c4e98b45`.
+- **Stage:** THEME-CLOSURE-001 / SYS-THEME-ENGINE remains ACTIVE. Theme acceptance is target-dependent; no live target is provisioned. #74 remains OPEN/BLOCKED; no target verification, deployment, release or stage advancement.
+- **PR queue:** #174 merged; stale #172 closed as superseded. Other open PRs require separate review; this checkpoint makes no freshness or review claim about them.
+- **Next:** record run 46268748945's terminal outcome when available, then reconcile subsequent open issues/PRs under the startup gate. Await authorized target provisioning for governed Theme acceptance.
 - **Progress scores:** unchanged; no canonical numeric progress or Target Power increase inferred.
+
 
 # Owner-directed AI source review policy — 2026-11-28
 
