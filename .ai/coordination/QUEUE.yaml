@@ -6,7 +6,7 @@ items:
   source: 'PR #174 / SYS-THEME-ENGINE'
   status: SOURCE_INTEGRATED
   priority: 1
-  note: 'PR #174 merged as d2da105; exact-head AI_SELF_CHECK and PR CI passed; resulting-main run 46268748945 passed. Theme remains ACTIVE pending #74 target evidence.'
+  note: 'PR #174 source merge d2da105 and PR #175 progress mirror merge 67813bd; resulting-main runs 46268748945 and 46269885396 passed. Theme remains ACTIVE pending #74 target evidence.'
 - id: NEX-ORCH-74
   source: 'Issue #74'
   status: ACTIVE_TARGET_CLOSURE
