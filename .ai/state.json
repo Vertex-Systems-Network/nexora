@@ -5,7 +5,7 @@
   "control_plane_branch": "claude/wizardly-ptolemy-i21c24",
   "base_branch": "main",
   "base_sha": "8c0a2d7bdf8e4df8e98b21e3c0d7ba4d3518e4eb",
-  "last_verified_source_sha": "3439ac7e324e867046674044ba4ad1586bd963af",
+  "last_verified_source_sha": "d42f480f6776d7bfcbee5a1968a0a6e08d71336c",
   "source_release": "1.0.0-rc.94",
   "installer_protocol": "v5.29",
   "source_generation": "n1-v5.29",
@@ -16,14 +16,10 @@
     "id": "THEME-CLOSURE-001",
     "name": "Theme Closure",
     "status": "ACTIVE",
-    "scope_note": "Owner-approved AI_SELF_CHECK for source-only review and narrow PR #152 source integration; fresh CI on the latest documentation head and exact-head AI_SELF_CHECK pending. Target BLOCKED, theme ACTIVE; no release claim."
+    "scope_note": "PR #152 source lifecycle, dependency remediation and AI source-review policy are integrated and verified on exact PR head and resulting main. THEME-CLOSURE-001 remains ACTIVE because its registered target-dependent acceptance is pending real target evidence. Issue #74 remains BLOCKED; no deployment, release or TARGET_VERIFIED claim."
   },
   "active_development_units": [
-    "SYS-THEME-ENGINE",
-    "SEC-THEME-CI-DEPS-001",
-    "SEC-REVIEW-OVERRIDE-PR152",
-    "SEC-PR152-SOURCE-INTEGRATION",
-    "SEC-AI-SOURCE-REVIEW-POLICY"
+    "SYS-THEME-ENGINE"
   ],
   "completed_control_stages": [
     {
@@ -99,18 +95,15 @@
     "guardrail": "Do not advance from source/CI, AI prose, app.url ownership, a bare /login 200, or historical repair evidence alone. Do not weaken TLS, redirects, child bounds, lock review, or target identity controls. Keep Source, Target and Release evidence separate."
   },
   "next_actions": [
-    "PR #152: verify exact-head CI including actual warning-hard test summary, record AI_SELF_CHECK and merge only under the approved narrow exception after all source gates pass; #74 stays BLOCKED.",
-    "Each increment: register unit, threat model, active plan, exact-head source AI_SELF_CHECK and applicable external/domain/target review before merge.",
-    "After an actual target is provisioned, obtain fresh readiness/current receipt evidence through the governed install/recovery path appropriate to its installed release.",
-    "Require the configured app.url web process to consume a fresh target-local one-time source/runtime challenge and verify the same acknowledgement through the exact target CLI.",
-    "Obtain authoritative /login evidence on that exact proven origin with TLS verification enabled and redirects disabled.",
+    "Await an operator-provisioned target before running the governed Theme/RUNTIME-TARGET-ACCEPTANCE verification; retain #74 as BLOCKED until exact target readiness, CLI-to-web identity and same-origin /login evidence pass.",
+    "Reconcile the open PR queue against current main. Do not merge stale, failing, review-pending or out-of-scope dependency carriers.",
     "Rotate the credential exposed by quarantined PR #71 through an authorized target/provider path without recording the replacement secret.",
-    "Only after target gates pass, mark RUNTIME-TARGET-ACCEPTANCE TARGET_VERIFIED."
+    "Only after all target gates pass, mark RUNTIME-TARGET-ACCEPTANCE TARGET_VERIFIED."
   ],
   "next_stage": {
-    "id": "AI-GOV-AUTOMATION-100",
-    "name": "AI governance automation (PR-to-unit traceability)",
-    "advance_when": "SECURITY-BASELINE-200 increments complete, or owner approves the protected-workflow traceability change"
+    "id": "EXTENSION-CLOSURE-001",
+    "name": "Extension Closure",
+    "advance_when": "Only after THEME-CLOSURE-001 meets its registered Definition of Done. Theme target verification is still pending; keep Theme current and do not advance from source CI alone."
   },
   "governance": {
     "development_unit_registry_required": true,

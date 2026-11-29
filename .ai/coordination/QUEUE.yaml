@@ -1,12 +1,12 @@
 schema_version: 1
 repository: Vertex-Systems-Network/nexora
-updated_at: '2026-09-30'
+updated_at: '2026-11-29'
 items:
 - id: NEX-THEME-152-FOLLOWUP
   source: 'PR #152 / SYS-THEME-ENGINE'
-  status: VERIFYING
+  status: SOURCE_INTEGRATED
   priority: 1
-  note: 'Owner removed mandatory separate reviewer for AI source work; exact-head AI_SELF_CHECK and fresh CI pending; target BLOCKED.'
+  note: 'PR #152 merged as d42f480; exact-head and resulting-main CI plus AI_SELF_CHECK passed. Theme remains ACTIVE pending #74 target evidence.'
 - id: NEX-ORCH-74
   source: 'Issue #74'
   status: ACTIVE_TARGET_CLOSURE
@@ -61,3 +61,8 @@ items:
   priority: 1
   note: 'Refresh stale plan with verified #103/#104/#105 evidence and honest remaining
     target/key/release gates.'
+- id: NEX-OPEN-PRS-20261129
+  source: 'Open PR intake on main@d42f480'
+  status: BLOCKED_RECONCILIATION
+  priority: 2
+  note: '#165/#167 exact-head CI green but no reviews; #166 Development QA failed; #160/#161/#162/#171 stale-base certification failures; #143 stale base despite older green CI; #172 separate stacked Theme tests, stale and non-mergeable. No PR is merged without its own scope/review/gates.'

@@ -1,3 +1,13 @@
+# Current checkpoint — PR #152 source integration verified — 2026-11-29
+
+- **Protected main:** `d42f480f6776d7bfcbee5a1968a0a6e08d71336c`; this is the squash merge of PR #152 exact head `c565d8facde3152f850a3dc4f180b28a71bae014`.
+- **Exact-head evidence:** release certification, Development QA, PR traceability, Windows QA and Chromium installer/Admin smokes passed; PHPUnit 856/7,370, frontend 14/14. AI_SELF_CHECK is recorded on PR #152.
+- **Resulting-main evidence:** release certification run [46261307755](https://github.com/Vertex-Systems-Network/nexora/actions/runs/46261307755) SUCCESS; 856 tests / 7,370 assertions; Composer audit 0 advisories; npm audit 0 vulnerabilities.
+- **Stage:** THEME-CLOSURE-001 / SYS-THEME-ENGINE remains ACTIVE. The registered Theme acceptance is target-dependent; no live target is provisioned. #74 remains OPEN/BLOCKED; no target verification, deployment, release or stage advancement.
+- **Open PR snapshot:** #165/#167 current-base CI green but no reviews; #166 Dev QA failed; #160/#161/#162/#171 stale-base certification failures; #143 stale base despite older green CI; #172 is separate planned Theme-test work, stale and non-mergeable. No other PR was merged.
+- **Next:** keep Theme current and await authorized target provisioning for its governed target acceptance. Reconcile each open PR independently; never carry #152's one-use exception to another PR.
+- **Progress scores:** unchanged; no canonical numeric progress or Target Power increase inferred.
+
 # Owner-directed AI source review policy — 2026-11-28
 
 Owner instruction: "reviewer wala ruleremove kr do jo krna ha AI ne khud krna ha". NEX-AI-SOURCE-REVIEW-015 / SEC-AI-SOURCE-REVIEW-POLICY; source-only separate reviewer requirement replaced by mandatory exact-head AI_SELF_CHECK with no fabricated approval. .ai/governance/source-review-policy.md. Previous #152 head 87051c9c18fa9ae0ef6350f771b5910fab3fed0b certified 856/7369 zero warnings, audits zero, checkout/Windows/browser/traceability PASS; evidence https://github.com/Vertex-Systems-Network/nexora/pull/152#issuecomment-7232115142. New head must run fresh CI, then record actual AI_SELF_CHECK. No tests/workflows/locks/runtime/native protections changed. Original scoped #152 source merge-time exception rebinds to revised source review policy; target #74 BLOCKED, stage ACTIVE, no stage advance/deployment/release. Separate planning commit c272aba7649d7815321bcba1bbbedac0cd8af076; policy commit 2b34241a8aa7ced542b1d26fe920691ef3b0cf44; publish once with expected head. Prior records below historical.
@@ -419,13 +429,14 @@ RELEASE POWER   25.0%
 | 094 | 2026-09-01 | governed integration merged to dev at `2f5eb3b9…`; governance run `33545705598` | canonical dev exact head green; froze N1.11 product source | scores unchanged |
 | 095 | 2026-09-02 | Issue #39; PR #40; target run `33550851207`; artifact `9817460169`; digest `b973ffdc…e1c8` | independently reviewed bounded N1.11 Customer Portal / CRM / Membership acceptance; carrier closed unmerged; advanced active cursor to N1.12 Search 2.0 | scores unchanged |
 | 096 | 2026-09-02 | Issue #41; PR #45; governed source `78976e9…`; certified carrier `449ea9b3…`; run `33563871904`; artifact `9822383456`; digest `6d298f5d…23731` | independently reviewed bounded N1.12 Search 2.0 acceptance; carrier closed unmerged; advanced active cursor to N1.13 Collaboration | scores unchanged |
+| 097 | 2026-11-29 | PR #152 exact head `c565d8f…`; main `d42f480…`; runs `46260412125`, `46260412232`, `46260412140`, `46261307755` | integrated the owner-authorized source-only theme lifecycle/dependency/review-policy work; exact-head and resulting-main certification PASS; preserved #74 target blocker and THEME-CLOSURE-001 current stage | scores unchanged |
 
 ---
 
 ## 10. Exact next action
 
 ```text
-Current (2026-11-28): verify AI source-review policy head with fresh CI and exact-head AI_SELF_CHECK; retain #74 target gate. Target Power unchanged.
+Current (2026-11-29): PR #152 merged as d42f480; exact-head and resulting-main certification passed. THEME-CLOSURE-001 remains ACTIVE pending target-dependent acceptance under #74; no target is provisioned. Target Power unchanged. Next source action: refresh exact-head CI and review for #165 and #167; resolve #166 Dev QA failure; rebase and recertify stale PRs only when their scoped work remains approved. Do not merge a PR with missing review or failing/stale checks. Independently revalidate #172 before any integration.
 ```
 
 Historical next-action list (N1.13 era):

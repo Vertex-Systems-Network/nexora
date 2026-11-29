@@ -1,3 +1,11 @@
+# Current handoff — THEME-CLOSURE-001 after PR #152 — 2026-11-29
+
+- Protected main `d42f480f6776d7bfcbee5a1968a0a6e08d71336c`; PR #152 merged from exact head `c565d8facde3152f850a3dc4f180b28a71bae014`.
+- Exact-head and resulting-main certification passed: 856 PHPUnit tests / 7,370 assertions; dependency audits clean. Exact-head traceability, Windows, frontend and browser QA passed.
+- Source-review/integration milestone SOURCE_INTEGRATED. THEME-CLOSURE-001 / SYS-THEME-ENGINE remains ACTIVE because target-dependent lifecycle acceptance is not met. #74 is OPEN/BLOCKED; no target is provisioned.
+- Next safe action: wait for authorized target provisioning and execute the governed target acceptance path; keep source, target and release evidence separate. Do not start EXTENSION-CLOSURE-001 or claim TARGET_VERIFIED before the current Theme DoD is met.
+- Open PRs #165/#167 have green CI but no reviews; #166 has failing Development QA; #160/#161/#162/#171 have stale bases/failing certification; #143 is stale despite older green CI; #172 contains separate planned Theme tests but has a stale base and is non-mergeable. Preserve them for separate reconciliation; #152's waiver does not cover them.
+
 # Owner-directed AI source review policy — 2026-11-28
 
 Owner instruction: "reviewer wala ruleremove kr do jo krna ha AI ne khud krna ha". NEX-AI-SOURCE-REVIEW-015 / SEC-AI-SOURCE-REVIEW-POLICY; source-only separate reviewer requirement replaced by mandatory exact-head AI_SELF_CHECK with no fabricated approval. .ai/governance/source-review-policy.md. Previous #152 head 87051c9c18fa9ae0ef6350f771b5910fab3fed0b certified 856/7369 zero warnings, audits zero, checkout/Windows/browser/traceability PASS; evidence https://github.com/Vertex-Systems-Network/nexora/pull/152#issuecomment-7232115142. New head must run fresh CI, then record actual AI_SELF_CHECK. No tests/workflows/locks/runtime/native protections changed. Original scoped #152 source merge-time exception rebinds to revised source review policy; target #74 BLOCKED, stage ACTIVE, no stage advance/deployment/release. Separate planning commit c272aba7649d7815321bcba1bbbedac0cd8af076; policy commit 2b34241a8aa7ced542b1d26fe920691ef3b0cf44; publish once with expected head. Prior records below historical.

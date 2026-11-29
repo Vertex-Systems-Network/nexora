@@ -28,9 +28,9 @@
     "Real-target acceptance and theme lifecycle target criterion; #74 stays open/BLOCKED; no TARGET_VERIFIED, deployment, release or stage advancement."
   ],
   "revocation_status": "NOT_REVOKED",
-  "activation_status": "OWNER_APPROVED_PENDING_EXACT_HEAD_AI_SELF_CHECK_AND_CI",
-  "consumption_status": "NOT_CONSUMED",
-  "final_head_binding": "Record exact final SHA, AI_SELF_CHECK identity/findings/disposition and all fresh check/run IDs on PR #152; no self-referential commit hash.",
+  "activation_status": "OWNER_APPROVED_AND_CONSUMED",
+  "consumption_status": "CONSUMED",
+  "final_head_binding": "Exact final PR head c565d8facde3152f850a3dc4f180b28a71bae014; AI_SELF_CHECK comment 7255612317; exact-head gates and resulting-main certification 46261307755 passed.",
   "rollback": "Discard unmerged candidate or governed revert PR; never rewrite protected main.",
   "previous_record_head": "87051c9c18fa9ae0ef6350f771b5910fab3fed0b",
   "review_policy": ".ai/governance/source-review-policy.md",
@@ -41,5 +41,10 @@
     "previous_record_head": "87051c9c18fa9ae0ef6350f771b5910fab3fed0b",
     "previous_approval_preserved": true,
     "interpretation": "Remove repository-only separate reviewer prerequisite for source work, including this adopting carrier. All other approved integration conditions retained."
+  },
+  "consumed_by": {
+    "merge_commit_sha": "d42f480f6776d7bfcbee5a1968a0a6e08d71336c",
+    "merged_at": "2026-11-29",
+    "pull_request": 152
   }
 }

@@ -1,3 +1,11 @@
+# PR #152 source integration merged and resulting main certified — 2026-11-29
+
+Protected main is `d42f480f6776d7bfcbee5a1968a0a6e08d71336c`, the squash merge of PR #152 exact head `c565d8facde3152f850a3dc4f180b28a71bae014` (base `8c0a2d7bdf8e4df8e98b21e3c0d7ba4d3518e4eb`). Exact-head release certification, development QA, traceability and Windows QA passed. PHPUnit passed 856 tests / 7,370 assertions; development frontend QA passed 14/14 and both Chromium browser smokes passed. Resulting-main release certification run [46261307755](https://github.com/Vertex-Systems-Network/nexora/actions/runs/46261307755) completed SUCCESS with 856 tests / 7,370 assertions, zero Composer advisories and zero npm vulnerabilities. Exact-head AI_SELF_CHECK and resulting-main evidence are recorded on PR #152.
+
+THEME-CLOSURE-001 remains ACTIVE: the registered Theme Engine acceptance is target-dependent. #74 remains OPEN/BLOCKED because no target is provisioned; no target verification, deployment, release or stage advancement is claimed.
+
+Open-PR intake at this checkpoint: #165 and #167 have green exact-head CI on current main but no reviews; #166 has a Development QA failure (release certification passes). #160/#161/#162/#171 have stale bases and failed certification; #143 has a stale base despite older green CI. #172 is a separate stacked Theme-test carrier with additional lifecycle regressions, stale base and mergeability false; its changes were not included in #152 and require a fresh plan/base/CI review. None of these PRs is merged here.
+
 # Owner-authorized root dependency promotion — 2026-11-28
 
 The user explicitly overrides the independent-review blocker for current PR #152 via WVR-NEX-PR152-OWNER-REVIEW-20261128. Owner authorization is recorded; no independent review is claimed. AGENTS and governance entry points cite the bounded exception. No CI/audit/test/native GitHub/target boundary is relaxed.

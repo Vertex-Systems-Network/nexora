@@ -4,7 +4,7 @@
 
 **Current development candidate:** `1.0.0-rc.94` — installer protocol `v5.29`.
 
-> **Canonical current status (2026-09-30):** protected main `3439ac7e324e867046674044ba4ad1586bd963af` includes merged #103 source reconciliation, #104 SQLite provenance fix and #105 authentication throttle repair. Exact resulting-main release certification `36742999910` **SUCCESS**. Source CI: 480 backend tests / 4607 assertions + 6 frontend tests PASS. Source is verified; live Target/Release remain **BLOCKED**.
+> **Canonical current status (2026-11-29):** protected main `d42f480f6776d7bfcbee5a1968a0a6e08d71336c` includes PR #152 source integration; resulting-main release certification `46261307755` **SUCCESS** (856 tests / 7,370 assertions; dependency audits clean). Theme remains ACTIVE pending target acceptance; #74 and release remain **BLOCKED**.
 
 > **Nine-point batch:** source reconciliation and disposable SQLite install/readiness/CLI↔web identity/login/recovery PASS. Approval-enforcement proposal #87 closed **NOT_PLANNED** under the owner decision. Historical key acceptance #72, live target #74 and final-release prerequisites remain incomplete. [Measured nine-point table](docs/nine-point-closure-batch.md) and [runtime proof](docs/stable-runtime-verification-2026-09-30.md). This PR reconciles the plan; it does not complete the product.
 
@@ -24,14 +24,15 @@ This rule applies on every AI development start, including work resumed from an 
 
 ## AI-Native Progress Ledger
 
-- **Observed:** 2026-11-28 (Asia/Karachi); main `8c0a2d7bdf8e4df8e98b21e3c0d7ba4d3518e4eb`.
-- **Stage/units:** THEME-CLOSURE-001 / SYS-THEME-ENGINE / SEC-THEME-CI-DEPS-001 / SEC-REVIEW-OVERRIDE-PR152 / SEC-PR152-SOURCE-INTEGRATION / SEC-AI-SOURCE-REVIEW-POLICY — ACTIVE / VERIFYING.
-- **Owner decision:** mandatory separate reviewer removed for source-only work; exact-head AI_SELF_CHECK required, no fabricated independent review. [Policy](.ai/governance/source-review-policy.md).
-- **Previous exact-head evidence:** `87051c9c18fa9ae0ef6350f771b5910fab3fed0b` 856 tests / 7369 assertions, zero PHPUnit warnings, locked audits zero, full CI PASS. Prior SHA only. Warning fix and locks unchanged.
-- **Next:** rerun required CI on the final source head and record its exact-head AI_SELF_CHECK on PR #152; integrate only if all gates remain green. Native, domain/target/release requirements remain unchanged; #74 stays BLOCKED.
-- **Target/release:** BLOCKED, #74 stays open; no live target, deployment, release or stage advancement.
-- **Current module progress:** `[??????????]` N/A — canonical numeric metric unavailable
-- **Overall progress:** `[??????????]` N/A — canonical numeric metric unavailable
+- **Observed:** 2026-11-29 (Asia/Karachi); protected main `d42f480f6776d7bfcbee5a1968a0a6e08d71336c`.
+- **Stage/units:** THEME-CLOSURE-001 / SYS-THEME-ENGINE — ACTIVE. PR #152 supporting work (dependency remediation, scoped review exception and AI source-review policy) is SOURCE_INTEGRATED.
+- **PR #152:** exact head `c565d8facde3152f850a3dc4f180b28a71bae014` merged by squash as `d42f480`. Exact-head AI_SELF_CHECK, release certification, development QA, traceability, Windows QA and browser smokes passed. PHPUnit: 856 tests / 7,370 assertions; frontend: 14/14.
+- **Resulting main:** release certification [46261307755](https://github.com/Vertex-Systems-Network/nexora/actions/runs/46261307755) **SUCCESS**; 856 tests / 7,370 assertions; Composer audit 0 advisories; npm audit 0 vulnerabilities.
+- **Next:** Theme's registered target-dependent Definition of Done is still pending. Await an operator-provisioned target, then use the governed target verification path. Keep #74 OPEN/BLOCKED; do not advance to Extension based on source CI.
+- **Open-PR gate:** #165/#167 CI green but no reviews; #166 Development QA failed; #160/#161/#162/#171 stale-base certification failures; #143 stale base with older green CI; #172 is a separate stale/non-mergeable Theme-test carrier. None was merged.
+- **Target/release:** BLOCKED. No live target, target verification, deployment, release or stage advancement is claimed.
+- **Current module progress:** `[??????????]` N/A — canonical numeric metric unavailable.
+- **Overall progress:** `[??????????]` N/A — canonical numeric metric unavailable.
 
 ## Current runtime closure
 
