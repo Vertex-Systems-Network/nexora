@@ -1,11 +1,12 @@
-# Current checkpoint — PR #174 source integration; resulting-main certification pending — 2026-11-29
+# Current checkpoint — dependency PR intake reconciled; target acceptance blocked — 2026-11-29
 
-- **Protected main:** `d2da1058294390cc73a10ff23a16bd20c4e98b45`; squash merge of PR #174 exact head `6140d9ff24e4202cb74e29cdba53943bca109bd8`.
+- **Protected main:** `e50b92b8f05e94c313a1430a20cc3a5016642149`; PR #174 source, PR #175 progress mirror, and dependency carriers #177/#178/#180 are integrated.
+- **Resulting-main evidence:** current-main governance run [46272955672](https://github.com/Vertex-Systems-Network/nexora/actions/runs/46272955672) completed SUCCESS.
 - **PR #174 exact-head evidence:** exact-head AI_SELF_CHECK recorded; PR traceability, release certification, development execution QA, Windows bootstrap QA, Chromium installer/Admin smoke, frontend 14/14 and dependency audits passed. PHPUnit: 859 tests / 7,427 assertions. The PR adds test coverage and plan scope only, with no production/runtime code changes.
 - **Resulting-main evidence:** release certification [46268748945](https://github.com/Vertex-Systems-Network/nexora/actions/runs/46268748945) completed SUCCESS on merged main SHA `d2da1058294390cc73a10ff23a16bd20c4e98b45`.
 - **Stage:** THEME-CLOSURE-001 / SYS-THEME-ENGINE remains ACTIVE. Theme acceptance is target-dependent; no live target is provisioned. #74 remains OPEN/BLOCKED; no target verification, deployment, release or stage advancement.
-- **PR queue:** #174 merged; stale #172 closed as superseded. Other open PRs require separate review; this checkpoint makes no freshness or review claim about them.
-- **Next:** record run 46268748945's terminal outcome when available, then reconcile subsequent open issues/PRs under the startup gate. Await authorized target provisioning for governed Theme acceptance.
+- **PR queue:** zero open PRs. #165/#167/#160/#161/#162/#171/#143/#179 were closed as superseded by clean carriers #177/#178/#180; #166 was closed for PHP 8.4 incompatibility with PHP 8.3 Development QA. Issue #74 is the sole open issue.
+- **Next:** await an operator-provisioned target and complete governed Theme acceptance. No target verification, deployment, release or stage advancement.
 - **Progress scores:** unchanged; no canonical numeric progress or Target Power increase inferred.
 
 
@@ -437,7 +438,7 @@ RELEASE POWER   25.0%
 ## 10. Exact next action
 
 ```text
-Current (2026-11-29): PR #152 merged as d42f480; exact-head and resulting-main certification passed. THEME-CLOSURE-001 remains ACTIVE pending target-dependent acceptance under #74; no target is provisioned. Target Power unchanged. Next source action: refresh exact-head CI and review for #165 and #167; resolve #166 Dev QA failure; rebase and recertify stale PRs only when their scoped work remains approved. Do not merge a PR with missing review or failing/stale checks. Independently revalidate #172 before any integration.
+Current (2026-11-29): main@e50b92b includes Theme lifecycle regression tests and reconciled dependencies #177/#178/#180; resulting-main run 46272955672 passed. No open PRs remain. THEME-CLOSURE-001 / SYS-THEME-ENGINE remains ACTIVE pending target-dependent acceptance under #74; no target is provisioned. Next: await an operator-provisioned target and run governed Theme acceptance. Do not claim target verification, deployment, release or stage advancement.
 ```
 
 Historical next-action list (N1.13 era):

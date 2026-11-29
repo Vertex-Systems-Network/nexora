@@ -2,9 +2,9 @@ schema_version: 1
 repository: Vertex-Systems-Network/nexora
 observed_main:
   branch: main
-  sha: d2da1058294390cc73a10ff23a16bd20c4e98b45
+  sha: e50b92b8f05e94c313a1430a20cc3a5016642149
   observed_at: '2026-11-29'
-  semantics: '#174 merged; PR-head CI PASS; resulting-main certification passed; Theme target acceptance pending; #74 BLOCKED.'
+  semantics: 'PR #174 source tests, PR #175 progress mirror and dependency PRs #177/#178/#180 integrated; resulting-main run 46272955672 passed; Theme target acceptance pending; #74 BLOCKED; zero open PRs.'
 active_issue:
   number: 74
 active_pr: null
@@ -17,14 +17,14 @@ current_milestone:
   id: NEX-THEME-FALLBACK-008
   status: SOURCE_INTEGRATED
 last_completed_milestone:
-  main_commit: d2da1058294390cc73a10ff23a16bd20c4e98b45
-  summary: 'PR #174 lifecycle regressions merged; PR-head evidence passed; resulting-main certification run 46268748945 passed; Theme remains active pending target evidence.'
-exact_next_safe_action: 'Continue issue/PR intake; keep THEME-CLOSURE-001 current until target-dependent DoD is met; await operator-provisioned target and retain #74 BLOCKED.'
+  main_commit: e50b92b8f05e94c313a1430a20cc3a5016642149
+  summary: 'Theme lifecycle tests and current dependency updates integrated through #174/#177/#178/#180; resulting-main governance run 46272955672 passed; target acceptance remains blocked.'
+exact_next_safe_action: 'Await operator-provisioned target for THEME-CLOSURE-001 acceptance; keep #74 OPEN/BLOCKED. Live open PR count is zero; resume plan after target input.'
 pending_runner_ids: []
 blocked_runner_ids: []
 current_blockers:
 - THEME-CLOSURE-001 target acceptance is pending an operator-provisioned target; #74 remains OPEN/BLOCKED.
-- Other open PRs still require separate reconciliation; this checkpoint makes no new review/freshness claim.
+- No open PRs remain; source/dependency queue is reconciled.
 - #74 actual target acceptance remains open; no live target provisioned or mutated.
 timeout_control:
   max_consolidated_status_refreshes_per_milestone: 1
@@ -43,7 +43,7 @@ readme_progress_sync:
 state_drift:
   detected: false
   notes:
-  - 'PR #174 and resulting-main run 46268748945 are reconciled; documentation mirror is being finalized through PR #175.'
+  - 'PR #174/#175 and dependency carriers #177/#178/#180 are reconciled; current-main run 46272955672 passed.'
 future_target_input:
   placeholder: <operator-provided-target-path>
   availability: NOT_PROVISIONED

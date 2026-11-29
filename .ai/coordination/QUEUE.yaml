@@ -1,6 +1,10 @@
 schema_version: 1
 repository: Vertex-Systems-Network/nexora
 updated_at: '2026-11-29'
+observed_main: e50b92b8f05e94c313a1430a20cc3a5016642149
+open_pr_count: 0
+open_issue_count: 1
+active_issue: 74
 items:
 - id: NEX-THEME-174-FOLLOWUP
   source: 'PR #174 / SYS-THEME-ENGINE'
@@ -62,7 +66,7 @@ items:
   note: 'Refresh stale plan with verified #103/#104/#105 evidence and honest remaining
     target/key/release gates.'
 - id: NEX-OPEN-PRS-20261129
-  source: 'Open PR intake on main@d42f480'
-  status: BLOCKED_RECONCILIATION
-  priority: 2
-  note: '#165/#167 exact-head CI green but no reviews; #166 Development QA failed; #160/#161/#162/#171 stale-base certification failures; #143 stale base despite older green CI; #172 separate stacked Theme tests, stale and non-mergeable. No PR is merged without its own scope/review/gates.'
+  source: 'Live GitHub intake on main@e50b92b'
+  status: RECONCILED
+  priority: 1
+  note: 'Zero open PRs. Old dependency/frontend carriers #165/#167/#160/#161/#162/#171/#143/#179 were closed as superseded by #177/#178/#180. #166 was closed because PHPUnit 13.4 requires PHP 8.4 while Development QA uses PHP 8.3.'

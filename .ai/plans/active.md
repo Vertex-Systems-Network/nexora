@@ -1,3 +1,11 @@
+# Current plan checkpoint — 2026-11-29
+
+Live issue/PR intake is reconciled on protected main `e50b92b8f05e94c313a1430a20cc3a5016642149`. PR #174 Theme lifecycle test scope, PR #175 progress mirror, and dependency carriers #177/#178/#180 are integrated. The current-main governance run [46272955672](https://github.com/Vertex-Systems-Network/nexora/actions/runs/46272955672) completed SUCCESS.
+
+There are zero open PRs. Dependency/frontend PRs #165/#167/#160/#161/#162/#171/#143/#179 were closed as superseded by the clean carriers; #166 was closed because PHPUnit 13.4 requires PHP 8.4, while Development QA uses PHP 8.3. Issue #74 is the sole open item and remains BLOCKED pending operator-provisioned target evidence.
+
+THEME-CLOSURE-001 / SYS-THEME-ENGINE remains ACTIVE. Next authorized action is target-dependent acceptance after the operator supplies the target. No deployment, release, target verification, or stage advancement is claimed.
+
 # THEME-CLOSURE-001 / SYS-THEME-ENGINE / SEC-THEME-CI-DEPS-001 / SEC-REVIEW-OVERRIDE-PR152 / SEC-PR152-SOURCE-INTEGRATION / SEC-AI-SOURCE-REVIEW-POLICY — NEX-AI-SOURCE-REVIEW-015
 
 # THEME-CLOSURE-001 / SYS-THEME-ENGINE / NEX-THEME-FALLBACK-008 — merged source test batch
@@ -649,16 +657,4 @@ Advance only when:
 3. deep compatibility PASS, zero mismatches, installed-data-plane mode;
 4. final readiness assertion PASS with current receipt;
 5. fresh target-local CLI→web challenge proof binds the configured origin to the exact target;
-6. `/login` returns HTTP 200 on that same exact proven origin without runtime/tenant/bootstrap blocker;
-7. state/handoff/registry/ledger evidence is updated;
-8. no immutable trust plane or validation/security rule was relaxed to force PASS.
-
-## Next stage
-
-`CORE-QA-001 — Super Admin + Core Application Functional QA`.
-
-Do not begin it before the current Definition of Done is satisfied.
-
-After Core QA, canonical sequence remains:
-
-`AI-GOV-AUTOMATION-100 → RESEARCH-DISCOVERY-100 → QUALITY-GOVERNANCE-100 → ADMIN-UX-CLOSURE-001 → SECURITY-BASELINE-200 → ARCH-BOUNDARY-100`.
+6. `/login` returns HTTP 200 on that same exact proven origin without runtime/tenant/bootstrap blocke
