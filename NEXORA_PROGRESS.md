@@ -2,7 +2,7 @@
 
 - **Protected main:** `d2da1058294390cc73a10ff23a16bd20c4e98b45`; squash merge of PR #174 exact head `6140d9ff24e4202cb74e29cdba53943bca109bd8`.
 - **PR #174 exact-head evidence:** exact-head AI_SELF_CHECK recorded; PR traceability, release certification, development execution QA, Windows bootstrap QA, Chromium installer/Admin smoke, frontend 14/14 and dependency audits passed. PHPUnit: 859 tests / 7,427 assertions. The PR adds test coverage and plan scope only, with no production/runtime code changes.
-- **Resulting-main evidence:** release certification [46268748945](https://github.com/Vertex-Systems-Network/nexora/actions/runs/46268748945) remains IN_PROGRESS at last observation; backend PHPUnit compatibility is still running. Do not infer its terminal result from PR-head CI.
+- **Resulting-main evidence:** release certification [46268748945](https://github.com/Vertex-Systems-Network/nexora/actions/runs/46268748945) completed SUCCESS on merged main SHA `d2da1058294390cc73a10ff23a16bd20c4e98b45`.
 - **Stage:** THEME-CLOSURE-001 / SYS-THEME-ENGINE remains ACTIVE. Theme acceptance is target-dependent; no live target is provisioned. #74 remains OPEN/BLOCKED; no target verification, deployment, release or stage advancement.
 - **PR queue:** #174 merged; stale #172 closed as superseded. Other open PRs require separate review; this checkpoint makes no freshness or review claim about them.
 - **Next:** record run 46268748945's terminal outcome when available, then reconcile subsequent open issues/PRs under the startup gate. Await authorized target provisioning for governed Theme acceptance.
