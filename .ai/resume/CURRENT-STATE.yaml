@@ -4,7 +4,7 @@ observed_main:
   branch: main
   sha: d2da1058294390cc73a10ff23a16bd20c4e98b45
   observed_at: '2026-11-29'
-  semantics: '#174 merged; PR-head CI PASS; resulting-main certification in progress; Theme target acceptance pending; #74 BLOCKED.'
+  semantics: '#174 merged; PR-head CI PASS; resulting-main certification passed; Theme target acceptance pending; #74 BLOCKED.'
 active_issue:
   number: 74
 active_pr: null
@@ -18,8 +18,8 @@ current_milestone:
   status: SOURCE_INTEGRATED
 last_completed_milestone:
   main_commit: d2da1058294390cc73a10ff23a16bd20c4e98b45
-  summary: 'PR #174 lifecycle regressions merged; PR-head evidence passed; resulting-main certification run 46268748945 is in progress; Theme remains active pending target evidence.'
-exact_next_safe_action: 'Record terminal result of resulting-main certification run 46268748945; keep THEME-CLOSURE-001 current until target-dependent DoD is met; await operator-provisioned target and retain #74 BLOCKED.'
+  summary: 'PR #174 lifecycle regressions merged; PR-head evidence passed; resulting-main certification run 46268748945 passed; Theme remains active pending target evidence.'
+exact_next_safe_action: 'Continue issue/PR intake; keep THEME-CLOSURE-001 current until target-dependent DoD is met; await operator-provisioned target and retain #74 BLOCKED.'
 pending_runner_ids: []
 blocked_runner_ids: []
 current_blockers:
@@ -41,9 +41,9 @@ progress:
 readme_progress_sync:
   required_every_material_milestone: true
 state_drift:
-  detected: true
+  detected: false
   notes:
-  - 'README and state mirror reconciliation for PR #174 is in progress on a documentation-only PR; resulting-main release certification run 46268748945 remains in progress.'
+  - 'PR #174 and resulting-main run 46268748945 are reconciled; documentation mirror is being finalized through PR #175.'
 future_target_input:
   placeholder: <operator-provided-target-path>
   availability: NOT_PROVISIONED
