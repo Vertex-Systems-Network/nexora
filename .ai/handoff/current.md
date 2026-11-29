@@ -2,10 +2,10 @@
 
 - Protected main `d2da1058294390cc73a10ff23a16bd20c4e98b45`; PR #174 merged from exact head `6140d9ff24e4202cb74e29cdba53943bca109bd8`.
 - PR #174 adds lifecycle regression tests and matching plan scope only. Exact-head AI_SELF_CHECK, traceability, release certification, Development QA, Windows bootstrap, browser smokes, frontend and audits passed; PHPUnit 859/7,427.
-- Resulting-main release certification run 46268748945 was IN_PROGRESS at last observation (backend PHPUnit compatibility running); terminal result is pending.
+- Resulting-main release certification run 46268748945 completed SUCCESS on merged main SHA `d2da1058294390cc73a10ff23a16bd20c4e98b45`.
 - THEME-CLOSURE-001 / SYS-THEME-ENGINE remains ACTIVE. Issue #74 is OPEN/BLOCKED; no live target provisioned, target acceptance incomplete. No stage advance, deployment or release claim.
 - PR #172 closed as superseded by #174. Other open PRs need fresh individual review; this checkpoint claims no status for them.
-- Next safe action: capture terminal result of run 46268748945, then continue open issues/PR reconciliation. Await operator-provisioned target for governed Theme acceptance; preserve source, target and release evidence separately.
+- Next safe action: continue open issues/PR reconciliation. Await operator-provisioned target for governed Theme acceptance; preserve source, target and release evidence separately.
 
 
 # Owner-directed AI source review policy — 2026-11-28
