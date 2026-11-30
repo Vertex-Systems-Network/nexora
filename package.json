@@ -70,7 +70,7 @@
     "@inertiajs/react": "^3.10.0",
     "@inertiajs/vite": "^3.10.0",
     "@internationalized/date": "^3.9.0",
-    "lucide-react": "^1.66.0",
+    "lucide-react": "^1.77.0",
     "react": "^19.3.1",
     "react-aria-components": "^1.22.1",
     "react-dom": "^19.3.1",
